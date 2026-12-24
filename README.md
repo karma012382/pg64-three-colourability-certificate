@@ -1,6 +1,8 @@
 # A three-colourability certificate for PG(6,4)
 
-This verification-only research candidate proves existence under the correctness, soundness and privacy assumptions of the specified Halo2 implementation. No private input, search routine, proving key or generator is distributed. The constraints are fixed by the public geometry. There is no priority or authorship claim.
+This verification-only research candidate proves existence under the correctness, soundness and privacy assumptions of the specified Halo2 implementation. No private input, search routine, proving key or generator is distributed. The constraints are fixed by the public geometry.
+
+Priority claim: subject to the proof-system assumptions above, this is to our knowledge the first determination of χ₄(7). The bounds previously implied by published results were 3 ≤ χ₄(7) ≤ 4, and the asymptotic consequence below improves the leading coefficient of the published bound χ₄(n) ≤ 2n/5+O(1) from 2/5 to 1/3. Released by KΛRMA Research. First public release: 24 December 2026 (UTC), [doi:10.5281/zenodo.25610706](https://doi.org/10.5281/zenodo.25610706). The proof file and the verifier are unchanged since that release.
 
 ## Independent check
 
