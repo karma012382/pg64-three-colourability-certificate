@@ -1,0 +1,12 @@
+[package]
+name = "pg64-plane4"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+halo2_proofs = "=0.4.2"
+ff = "0.14"
+
+[profile.release]
+strip = true
