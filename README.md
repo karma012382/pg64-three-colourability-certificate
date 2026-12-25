@@ -38,3 +38,7 @@ For each group of three local lines, one private cell z satisfies z δ₁ δ₂ 
 Subject to the proof-system assumptions, the upper bound here and the hyperplane lower bound from [T. S. Tomar, New small values and recursive bounds for colourings of finite projective spaces, Hexagon, Theorem 1.1](https://hexagonmath.org/2612.06318v1) give χ₄(7)=3. See also [Bishnoi, Cames van Batenburg and Ravi, Remark 3 and Lemma 2](https://arxiv.org/pdf/2512.01760v3#page=7). Lemma 2 gives χ₄(n) ≤ χ₄(n−6)+2 for vector dimension n ≥ 8. Writing n = 6m+r with 2 ≤ r ≤ 7 yields χ₄(n) ≤ 2m+χ₄(r), hence n/3+O(1) as an upper bound. No optimality of the asymptotic coefficient is asserted.
 
 [Halo2 project](https://github.com/zcash/halo2)
+
+## Contact
+
+For questions or requests, please write to rkdtn128@gmail.com.
