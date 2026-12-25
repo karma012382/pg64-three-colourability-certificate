@@ -41,4 +41,4 @@ Subject to the proof-system assumptions, the upper bound here and the hyperplane
 
 ## Contact
 
-For questions or requests, please write to rkdtn128@gmail.com.
+For questions or requests, please write to KARMA082@proton.me.
