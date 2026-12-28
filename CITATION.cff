@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you refer to this certificate, please cite it as below."
+type: software
+title: "A three-colourability certificate for PG(6,4): verification package"
+version: "0.1.1"
+date-released: "2026-12-25"
+doi: "10.5281/zenodo.25610705"
+url: "https://github.com/karma012382/pg64-three-colourability-certificate"
+authors:
+  - name: "KΛRMA Research"
