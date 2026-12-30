@@ -42,3 +42,5 @@ The upper bound here and the hyperplane lower bound from [T. S. Tomar, New small
 ## Contact
 
 For questions or requests, please write to KARMA082@proton.me.
+
+If you build on these results, please cite this release and let us know: https://thebenchmarque.com/karma-research#krForm
