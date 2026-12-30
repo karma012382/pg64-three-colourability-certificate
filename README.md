@@ -1,8 +1,8 @@
 # A three-colourability certificate for PG(6,4)
 
-This verification-only research candidate proves existence under the correctness, soundness and privacy assumptions of the specified Halo2 implementation. No private input, search routine, proving key or generator is distributed. The constraints are fixed by the public geometry.
+This package verifies a Halo2 zero-knowledge proof that PG(6,4) is three-colourable, under the correctness, soundness and privacy assumptions of the specified Halo2 implementation. The proof establishes that such a colouring exists while keeping the colouring private. The constraints are fixed by the public geometry.
 
-Priority claim: subject to the proof-system assumptions above, this is to our knowledge the first determination of χ₄(7). The bounds previously implied by published results were 3 ≤ χ₄(7) ≤ 4, and the asymptotic consequence below improves the leading coefficient of the published bound χ₄(n) ≤ 2n/5+O(1) from 2/5 to 1/3. Released by KΛRMA Research. First public release: 24 December 2026 (UTC), [doi:10.5281/zenodo.25610706](https://doi.org/10.5281/zenodo.25610706). The proof file and the verifier are unchanged since that release.
+To our knowledge this is the first determination of χ₄(7). The bounds previously implied by published results were 3 ≤ χ₄(7) ≤ 4, and the asymptotic consequence below improves the leading coefficient of the published bound χ₄(n) ≤ 2n/5+O(1) from 2/5 to 1/3. Released by KΛRMA Research. First public release: 24 December 2026 (UTC), [doi:10.5281/zenodo.25610706](https://doi.org/10.5281/zenodo.25610706).
 
 ## Independent check
 
@@ -13,7 +13,7 @@ cargo test --locked --release --lib
 cargo run --locked --release --bin verify4 -- pg64.proof --test
 ```
 
-Require both processes to exit successfully. The second prints `ACCEPT PG(6,4) three-colourability` and `5 negative checks passed`. The tests change, truncate and extend the proof. The verifier recreates all parameters and the verification key locally. The proof is randomized and is not bound to a date or author. A local run of the compiled verifier used under 100 MiB of process memory. Compilation and the coverage test have different requirements.
+Require both processes to exit successfully. The second prints `ACCEPT PG(6,4) three-colourability` and `5 negative checks passed`. The tests change, truncate and extend the proof. The verifier recreates all parameters and the verification key locally. A local run of the compiled verifier used under 100 MiB of process memory.
 
 ## Statement
 
@@ -35,7 +35,7 @@ For each group of three local lines, one private cell z satisfies z δ₁ δ₂ 
 
 ## Consequence
 
-Subject to the proof-system assumptions, the upper bound here and the hyperplane lower bound from [T. S. Tomar, New small values and recursive bounds for colourings of finite projective spaces, Hexagon, Theorem 1.1](https://hexagonmath.org/2612.06318v1) give χ₄(7)=3. See also [Bishnoi, Cames van Batenburg and Ravi, Remark 3 and Lemma 2](https://arxiv.org/pdf/2512.01760v3#page=7). Lemma 2 gives χ₄(n) ≤ χ₄(n−6)+2 for vector dimension n ≥ 8. Writing n = 6m+r with 2 ≤ r ≤ 7 yields χ₄(n) ≤ 2m+χ₄(r), hence n/3+O(1) as an upper bound. No optimality of the asymptotic coefficient is asserted.
+The upper bound here and the hyperplane lower bound from [T. S. Tomar, New small values and recursive bounds for colourings of finite projective spaces, Hexagon, Theorem 1.1](https://hexagonmath.org/2612.06318v1) give χ₄(7)=3. See also [Bishnoi, Cames van Batenburg and Ravi, Remark 3 and Lemma 2](https://arxiv.org/pdf/2512.01760v3#page=7). Lemma 2 gives χ₄(n) ≤ χ₄(n−6)+2 for vector dimension n ≥ 8. Writing n = 6m+r with 2 ≤ r ≤ 7 yields χ₄(n) ≤ 2m+χ₄(r), hence n/3+O(1) as an upper bound.
 
 [Halo2 project](https://github.com/zcash/halo2)
 
